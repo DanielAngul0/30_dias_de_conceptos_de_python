@@ -1,0 +1,95 @@
+<resources>
+    <string name="app_name">30 Días de Conceptos de Python</string>
+    <string name="dia_n">Día %1$d</string>
+    <string name="titulo_n">Título: %1$s</string>
+
+    <string name="titulo_dia_1">Variables y asignación</string>
+    <string name="descripcion_dia_1">Son nombres que enlazan con objetos en memoria; en Python la asignación (x = 5) no copia el valor sino que apunta el nombre al objeto. Permiten reasignar, enlazar múltiples nombres al mismo objeto y usar asignación múltiple (a, b = 1, 2), lo que facilita transformaciones y paso de datos entre funciones.</string>
+
+    <string name="titulo_dia_2">Tipos de datos básicos</string>
+    <string name="descripcion_dia_2">Incluyen int (enteros), float (coma flotante), bool (verdadero/falso) y complex (números complejos). Cada tipo tiene operaciones y comportamientos propios (por ejemplo, división entre enteros produce float en Python 3) y entenderlos evita errores de precisión y conversiones implícitas.</string>
+
+    <string name="titulo_dia_3">Cadenas (strings)</string>
+    <string name="descripcion_dia_3">Secuencias inmutables de caracteres con muchas utilidades: formateo (f&quot;hola &#123;nombre&#125;&quot;), slicing (s[1:4]) y métodos (split, replace, strip). Su inmutabilidad significa que las operaciones crean nuevos objetos; esto afecta rendimiento en bucles grandes y motiva usar join para concatenar muchas partes eficientemente.</string>
+
+    <string name="titulo_dia_4">Listas</string>
+    <string name="descripcion_dia_4">Estructuras ordenadas y mutables que aceptan elementos heterogéneos; soportan operaciones como append, extend, insert, pop y slicing. Son la estructura dinámica más usada para colecciones en memoria: permiten ordenar, filtrar y transformar datos con facilidad.</string>
+
+    <string name="titulo_dia_5">Tuplas</string>
+    <string name="descripcion_dia_5">Colecciones ordenadas e inmutables, útiles para retornar múltiples valores de una función o claves de diccionarios; permiten desempaquetado (x, y = punto) y suelen representar registros constantes. Su inmutabilidad las hace ligeramente más rápidas que listas.</string>
+
+    <string name="titulo_dia_6">Diccionarios</string>
+    <string name="descripcion_dia_6">Mapas clave:valor implementados como tablas hash; permiten acceso, inserción y búsqueda rápida por clave (d[key]). Ideales para modelar objetos, contar ocurrencias, indexar datos por id y usar métodos como get, items y comprehensions para transformaciones eficientes.</string>
+
+    <string name="titulo_dia_7">Conjuntos (sets)</string>
+    <string name="descripcion_dia_7">Colecciones sin orden de elementos únicos que permiten operaciones matemáticas (unión, intersección, diferencia). Excelentes para eliminar duplicados y pruebas rápidas de pertenencia (x in s) con coste promedio O(1).</string>
+
+    <string name="titulo_dia_8">Control de flujo (if/elif/else)</string>
+    <string name="descripcion_dia_8">Estructuras para ejecutar código condicionalmente según expresiones booleanas. Combinadas con operadores lógicos y comparaciones permiten codificar reglas, validaciones y rutas de ejecución claras y mantenibles.</string>
+
+    <string name="titulo_dia_9">Bucles (for / while)</string>
+    <string name="descripcion_dia_9">for itera sobre cualquier iterable (listas, strings, generadores), while ejecuta mientras una condición sea verdadera. Junto a break y continue controlan flujo de iteración; elegir el bucle correcto mejora legibilidad y evita errores como bucles infinitos.</string>
+
+    <string name="titulo_dia_10">Comprensiones</string>
+    <string name="descripcion_dia_10">Sintaxis compacta para construir colecciones a partir de iterables con expresiones y condiciones ([x*2 for x in lista if x&gt;0]). Mejoran la legibilidad y, a menudo, el rendimiento frente a bucles explícitos, especialmente para transformaciones simples y filtrados.</string>
+
+    <string name="titulo_dia_11">Funciones (def / return)</string>
+    <string name="descripcion_dia_11">Bloques reutilizables que reciben parámetros, realizan trabajo y devuelven resultados; promueven modularidad y separación de responsabilidades. Buenas prácticas incluyen docstrings, limitar efectos secundarios y diseñar interfaces claras para facilitar pruebas y mantenimiento.</string>
+
+    <string name="titulo_dia_12">Expresiones lambda</string>
+    <string name="descripcion_dia_12">Funciones anónimas de una sola expresión (lambda x: x**2) usadas para callbacks rápidos (en sorted, map o filter). Convenientes para funciones pequeñas inline; cuando la lógica crece, es preferible usar def para mayor claridad.</string>
+
+    <string name="titulo_dia_13">Ámbito y namespaces</string>
+    <string name="descripcion_dia_13">Reglas que determinan dónde se resuelven los nombres: local, enclosing, global y builtins (LEGB). Comprender estos niveles evita bugs sutiles al modificar variables desde funciones anidadas y permite usar global o nonlocal cuando sea necesario con cuidado.</string>
+
+    <string name="titulo_dia_14">Módulos y paquetes</string>
+    <string name="descripcion_dia_14">Agrupan código en archivos (.py) y carpetas para organizar proyectos grandes; usar import y from ... import facilita la reutilización. Paquetes con __init__.py permiten diseños modulares y mejoran testabilidad, legibilidad y despliegue.</string>
+
+    <string name="titulo_dia_15">Entornos virtuales y pip</string>
+    <string name="descripcion_dia_15">venv o virtualenv aíslan dependencias por proyecto para evitar conflictos; pip instala paquetes desde PyPI. Mantener un requirements.txt o pyproject.toml garantiza reproducibilidad y facilita despliegues y colaboración en equipos.</string>
+
+    <string name="titulo_dia_16">Manejo de excepciones</string>
+    <string name="descripcion_dia_16">Capturar errores previsibles evita caídas del programa y permite limpieza o reintentos. Usar excepciones específicas (no capturar Exception a lo bruto) y finally para liberar recursos son prácticas que mejoran robustez y depuración.</string>
+
+    <string name="titulo_dia_17">Entrada/Salida de archivos (file I/O)</string>
+    <string name="descripcion_dia_17">Lectura y escritura con open() y modos (&quot;r&quot;,&quot;w&quot;,&quot;a&quot;,&quot;rb&quot;), y manejo de cursor y buffering. Es importante gestionar codificaciones (UTF-8) y excepciones para evitar corrupciones; usar with es la forma recomendada para asegurar el cierre de archivos.</string>
+
+    <string name="titulo_dia_18">Context managers (with)</string>
+    <string name="descripcion_dia_18">Patrón para gestionar recursos que deben limpiarse (archivos, conexiones, locks). Al implementar __enter__ y __exit__ se garantiza liberación ante excepciones; además se puede crear context managers con contextlib.</string>
+
+    <string name="titulo_dia_19">Generadores y yield</string>
+    <string name="descripcion_dia_19">Funciones que ceden control y mantienen estado entre llamadas, produciendo valores uno a uno sin construir la colección entera. Ideales para streams grandes o I/O perezoso, reduciendo memoria y permitiendo pipelines iterativos eficientes.</string>
+
+    <string name="titulo_dia_20">Iteradores y protocolo iterator</string>
+    <string name="descripcion_dia_20">Objetos que implementan __iter__() y __next__() permiten ser consumidos por for. Conocer el protocolo ayuda a crear estructuras iterables personalizadas y a interoperar con la librería estándar y APIs que aceptan iterables.</string>
+
+    <string name="titulo_dia_21">Decoradores</string>
+    <string name="descripcion_dia_21">Funciones que envuelven otras funciones para modificar o extender su comportamiento (ej.: logging, control de acceso, memoización). Permiten aplicar aspectos transversales sin tocar la función original; existen decoradores con parámetros y para métodos de clase.</string>
+
+    <string name="titulo_dia_22">Closures (cierres)</string>
+    <string name="descripcion_dia_22">Funciones anidadas que retienen acceso a variables del contexto exterior aún después de que éste haya terminado. Útiles para encapsular estado privado y construir factories o callbacks configurables sin necesidad de clases.</string>
+
+    <string name="titulo_dia_23">Clases y OOP</string>
+    <string name="descripcion_dia_23">Definen tipos con atributos y métodos (class) para modelar entidades y comportamientos. OOP facilita encapsulación, organización del código y reuso, pero requiere diseño (responsabilidades, cohesión) para evitar clases monolíticas.</string>
+
+    <string name="titulo_dia_24">Herencia y polimorfismo</string>
+    <string name="descripcion_dia_24">Heredar permite extender o especializar clases existentes; el polimorfismo permite usar diferentes objetos a través de la misma interfaz. Habilitan diseño orientado a extensibilidad, aunque el abuso de herencia puede complicar el mantenimiento (a veces la composición es mejor).</string>
+
+    <string name="titulo_dia_25">Dataclasses y namedtuple</string>
+    <string name="descripcion_dia_25"><![CDATA[El módulo dataclasses simplifica la creación de clases de datos, @dataclass reduce boilerplate al crear clases orientadas a datos (autogenera __init__, __repr__, etc.), y namedtuple proporciona tuplas con campos nombrados. Ideales para registros con menos código y mejor legibilidad.]]></string>
+
+    <string name="titulo_dia_26">Anotaciones de tipo (type hints)</string>
+    <string name="descripcion_dia_26">Uso de typing para documentar tipos (List[int], Optional[str]) y permitir comprobación estática con herramientas (mypy). No afectan ejecución, pero mejoran mantenibilidad, autocompletado y detección temprana de errores en proyectos grandes.</string>
+
+    <string name="titulo_dia_27">Programación asíncrona (async/await)</string>
+    <string name="descripcion_dia_27">Permite escribir código concurrente no bloqueante para I/O intensivo (red, discos) usando corutinas. Al usar await se cede control al bucle de eventos; diseñar correctamente evita bloqueos y mejora el rendimiento en servidores y aplicaciones I/O-bound.</string>
+
+    <string name="titulo_dia_28">Concurrencia: threads, multiprocessing y GIL</string>
+    <string name="descripcion_dia_28">Hilos (threading) sirven para tareas I/O-bound; multiprocessing crea procesos separados para aprovechar múltiples CPUs. El GIL en CPython limita la ejecución simultánea de bytecode en un solo proceso, por lo que para CPU-bound suele preferirse multiprocessing o extensiones en C.</string>
+
+    <string name="titulo_dia_29">Pruebas unitarias y pytest/unittest</string>
+    <string name="descripcion_dia_29">Escribir tests automatizados asegura que cambios no rompan comportamiento esperado. unittest es la librería estándar; pytest aporta sintaxis más simple, fixtures y plugins que facilitan tests parametrizados, mocks y pruebas de integración.</string>
+
+    <string name="titulo_dia_30">Serialización (JSON, pickle)</string>
+    <string name="descripcion_dia_30">Convertir objetos a formatos persistentes (json para interoperabilidad, pickle para objetos Python binarios). JSON es legible y portable entre lenguajes; pickle guarda estructura arbitraria pero no es seguro con datos no confiables. Elegir el formato correcto es clave para seguridad y compatibilidad.</string>
+</resources>
